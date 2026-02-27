@@ -1,0 +1,122 @@
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ff5722;
+}
+
+.nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    font-size: 17px;
+    color: #333;
+    font-weight: 500;
+    transition: 0.25s;
+}
+.nav a:hover {
+    color: #ff5722;
+}
+
+/* ===== HERO ===== */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+    background: linear-gradient(135deg,#fff2eb,#ffe1d4);
+}
+
+.hero-left h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-left p {
+    margin-top: 18px;
+    font-size: 18px;
+    color: #555;
+}
+
+.btn-main {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 32px;
+    background: #ff5722;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.btn-main:hover {
+    background: #e64a19;
+    transform: translateY(-2px);
+}
+
+.hero-right img {
+    width: 450px;
+    border-radius: 18px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== SERVICES ===== */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 60px 0;
+}
+
+.service-card {
+    width: 230px;
+    padding: 25px;
+    background: #fff;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transition: 0.25s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.icon {
+    font-size: 40px;
+    color: #ff5722;
+    margin-bottom: 12px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #fafafa;
+    border-top: 1px solid #eee;
+    margin-top: 50px;
+    font-size: 15px;
+}
